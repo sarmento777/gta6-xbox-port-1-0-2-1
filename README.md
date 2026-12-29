@@ -4,6 +4,8 @@ This repository records the reported release metadata for Grand Theft Auto VI (G
 
 ## Reported artifacts
 
+According to PortWatch VI, the 208.5 GiB port package excludes the main executable. The executable is distributed separately in `early_xmas.zip`. [PortWatch VI tracker data](https://portwatch-vi.xyz/data/tracker.json)
+
 | Artifact | Reported size | Expected SHA-256 |
 | --- | --- | --- |
 | Xbox Port v1.0.2.1 package | 208.5 GiB | No hash provided |
