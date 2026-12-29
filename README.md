@@ -23,9 +23,18 @@ A match establishes byte-for-byte agreement with the supplied digest. The publis
 
 ## Supplied BitTorrent metadata
 
-- Port package info hash: `465d6a0eac381e68ca77115f44f19f0c968b9590`
-- ZIP info hash: `f47564105e54b1a327b46dcdcdd917b4c89b2269`
-- Tracker: `udp://open.tracker.cl:1337/announce`
+### Xbox Port v1.0.2.1 package
+
+```text
+magnet:?xt=urn:btih:465d6a0eac381e68ca77115f44f19f0c968b9590&tr=udp://open.tracker.cl:1337/announce
+```
+
+### early_xmas.zip
+
+```text
+magnet:?xt=urn:btih:f47564105e54b1a327b46dcdcdd917b4c89b2269&dn=early_xmas.zip&xl=57145661&tr=udp://open.tracker.cl:1337/announce
+```
+
 - Reported ZIP password: `thankyoucyberleek`
 
 ## Supplied references
