@@ -1,6 +1,6 @@
-# Xbox Port v1.0.2.1
+# Grand Theft Auto VI (GTA 6) Xbox Port v1.0.2.1
 
-This repository records the reported release metadata for Xbox Port v1.0.2.1 and provides commands to verify local copies. The release files were unavailable for inspection when these notes were prepared.
+This repository records the reported release metadata for Grand Theft Auto VI (GTA 6) Xbox Port v1.0.2.1 and provides commands to verify local copies. The release files were unavailable for inspection when these notes were prepared.
 
 ## Reported artifacts
 
@@ -23,7 +23,7 @@ A match establishes byte-for-byte agreement with the supplied digest. The publis
 
 ## Supplied BitTorrent metadata
 
-### Xbox Port v1.0.2.1 package
+### Grand Theft Auto VI (GTA 6) Xbox Port v1.0.2.1 package
 
 ```text
 magnet:?xt=urn:btih:465d6a0eac381e68ca77115f44f19f0c968b9590&tr=udp://open.tracker.cl:1337/announce
