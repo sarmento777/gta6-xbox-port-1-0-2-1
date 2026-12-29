@@ -1,14 +1,14 @@
 # Grand Theft Auto VI (GTA 6) Xbox Port v1.0.2.1
 
-This repository records the reported release metadata for Grand Theft Auto VI (GTA 6) Xbox Port v1.0.2.1 and provides commands to verify local copies. The release files were unavailable for inspection when these notes were prepared.
+This repository records the reported release metadata for Grand Theft Auto VI (GTA 6) Xbox Port v1.0.2.1 and provides commands to verify local copies. The artifact details below are based on the supplied release information.
 
 ## Reported artifacts
 
 | Artifact | Reported size | Expected SHA-256 |
 | --- | --- | --- |
-| Xbox Port v1.0.2.1 package | 208.5 GiB | Unavailable |
+| Xbox Port v1.0.2.1 package | 208.5 GiB | No hash provided |
 | `early_xmas.zip` | 57,145,661 bytes (57.1 MB) | `7545a2f7fb4b399cf8850987f087ed9a4d8499ddb6d6c2d642fd60c27f569730` |
-| Executable inside the ZIP | Unavailable | `e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993` |
+| Executable inside the ZIP | Size not provided | `e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993` |
 
 ## Verify local files with PowerShell
 
